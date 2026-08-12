@@ -1,0 +1,5 @@
+print("123".isdigit())
+print("-5".isdigit())
+print("12.5".isdigit())
+print("".isdigit())
+print("１２３".isdigit())

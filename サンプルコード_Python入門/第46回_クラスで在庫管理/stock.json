@@ -1,0 +1,21 @@
+[
+  {
+    "type": "Product",
+    "name": "マウス",
+    "price": 1980,
+    "stock": 2
+  },
+  {
+    "type": "Product",
+    "name": "キーボード",
+    "price": 4800,
+    "stock": 7
+  },
+  {
+    "type": "PerishableProduct",
+    "name": "コーヒー豆",
+    "price": 1200,
+    "stock": 10,
+    "expiry": "2026-09-30"
+  }
+]

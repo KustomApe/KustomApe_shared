@@ -1,0 +1,7 @@
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+p = Product("マウス", 1980)
+print(p)
